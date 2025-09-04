@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Kaushan+Script&family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Noto+Sans+Mono:wght@100..900&display=swap');
+:root {
+    /* fonts to be used */
+    --header-font:'Kanit', sans-serif;
+    --logo-font:'Kaushan Script', cursive;
+    --piaceholder-font:'Lobster Two', cursive;
+    --body-font:'Noto Sans Mono', monospace;
+
+/* colours */
+--highlight: orange;
+--primary-color: black;
+--secondary-color: white;
+
+/* boder radius */
+--rad1: 50%;
+--rad2: 5rem;
+
+/* transitions */
+--trans: all 3s ease-in-out;
+
+/* present */
+
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: var(--body-font)
+}
+
+input,
+textarea,
+body{
+    font-family: var(--body-font);
+}
+
+body{
+    color: var(--text-color);
+    background: url(/assets/bg-home.webp);
+}
+
+h3{
+    font-family: var(--header-font);
+    color: var(--highlight);
+}
+
+ul{
+    list-style: none;
+}
+
+p{
+    line-height: 1.8;
+}
+.logo{
+    font-family: var(--logo-font);
+}

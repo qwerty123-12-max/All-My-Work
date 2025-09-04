@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <style>
+        @media (max-width: 600px){
+        .flex-container{
+            flex-direction: column;
+        }
+        }
+
+        .flex-container{
+            display: flex;
+            background-color: dodgerblue;
+            flex-direction:row;
+            /* types of flex directions
+            Row, Column, Column-reverse, Row-reverse, inherit, Initial, Unset */
+            flex-wrap:wrap;
+            flex-flow: row wrap;
+        }
+        .flex-container > div{
+            background-color: #7fffd4;
+            margin: 10px;
+            padding: 20px;
+            font-size: 30px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <h1>Create a Flex Container</h1>
+    <div class="flex-container">
+        <div style="font-size:smaller;" >One</div>
+        <div style="font-weight: bold;">Two</div>
+        <div style="font-style: oblique;">Three</div>
+        <div style="font-style: italic;">One</div>
+        <div style="flex-grow: 100;">Two</div>
+        <div style="flex-grow: 2;">Three</div>
+        <div style="flex-grow: 1;">One</div>
+        <div style="flex-grow: 2;">Two</div>
+        <div style="flex-grow: 80;">Three</div>
+        <div style="flex-grow: 1;">One</div>
+        <div style="flex-grow: 2;">Two</div>
+        <div style="flex-grow: 3;">Three</div>
+        <div style="flex-grow: 1;">One</div>
+        <div style="flex-grow: 2;">Two</div>
+        <div style="color: red;">Three</div>
+    </div>
+    <p>A Flex layout <em>display</em> property set to <em></em></p>
+    <P>Direct child elments of the flexible Container that are flex item</P>
+</body>
+</html>

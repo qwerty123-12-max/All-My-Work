@@ -1,0 +1,84 @@
+/*=====Reset=====*/
+*{box-sizing: border-box; margin: 0; padding: 0;}
+body{line-height: 1.6;}
+.nav-bar {
+    display:flexbox;
+    justify-content: space-between;
+    align-content: center;
+    flex-direction: row;
+    background-color: black;
+}
+.nav-links {
+    color: white;
+    display: flex;
+    gap: 50px;
+}
+
+
+/*=====Colors=====*/
+.bg-dark{background-color: black;}
+.bg-light{background-color: white;}
+.bg-white{background-color: white;}
+.text-white{color: white;}
+.text-grey{color: gray;}
+.text-black{color: black;}
+
+/*=====Spacing=====*/
+.m-0{margin: 0;}
+.m-2{margin: 8px;}
+.mb-3{margin-bottom: 8px;}
+.mt-1{margin-top: 4px;}
+.p-0{padding: 0;}
+.p-2{padding: 8px;}
+.p-3{padding: 16px;}
+.pb-1{padding-bottom: 4px;}
+
+/*=====Text=====*/
+.text-center{text-align: center;}
+.text-left{text-align: left;}
+.text-bold{font-weight: bold;}
+.text-sm{font-size: 0.875rem;}
+.text-md{font-size: 1rem;}
+.text-lg{font-size: 1.25rem;}
+.text-xl{font-size: 1.5rem;}
+.font-sans{font-family: Arial, Helvetica, sans-serif;}
+
+/*=====Border=====*/
+.border-b{border-bottom: 2px solid snow;}
+
+/*=====List=====*/
+.lists{list-style: disc inside;}
+
+ #menu{
+    display: none;
+}
+
+/*show menu when "show"*/
+#menu.show{
+    display: block;
+}
+.logo{
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+header{
+    background: black;
+    color: white;
+    padding: 1rem;
+}
+/*Tablet (≤768px) :2 columns*/
+
+@media (min-width: 768px){
+    .feature-grid{
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/*desktop (≤1200px): 3 columns*/
+
+@media(min-width: 1200px){
+    .feature-grid{
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+

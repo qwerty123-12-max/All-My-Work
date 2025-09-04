@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Favourite</title>
+</head>
+<body>
+    <h1>traevellng destinations</h1>
+    <p>If you are looking for an unforgettable travel experience, Asia is the perfect destination. From exquisite cuisine to exotic culture, Asia has everything for you to relax, enjoy, explore, and experience. Here are the best countries to visit in Asia for your consideration.</p>
+    <h2>Thailand</h2>
+    <p>Thailand is a Southeast Asian country. It's known for tropical beaches, opulent royal palaces, ancient ruins and ornate temples displaying figures of Buddha. In Bangkok, the capital, an ultramodern cityscape rises next to quiet canalside communities and the iconic temples of Wat Arun, Wat Pho and the Emerald Buddha Temple (Wat Phra Kaew). Nearby beach resorts include bustling Pattaya and fashionable Hua Hin.</p>
+    <br>
+    <p> Tropical Beaches: Southeast Asia is renowned for its stunning beaches, secluded islands and bays such as those found in Thailand, the Philippines, Indonesia, and Vietnam. Crystal-clear waters, white sandy shores, and vibrant coral reefs make these destinations ideal for beach lovers and water sport enthusiasts.</p>
+    <br>
+    <p>Thailand is a place that will ignite all your five senses upon your first few hours of being there, so get ready to be tested, especially as a first time visitor. Chances are that you’ll be landing in the busting metropolis of Bangkok, so get ready for what looks like organized chaos. You’ll see tons of people rushing around the streets, smell the street food frying away, hear the sound of honking tuk-tuks as they whiz by you, taste the best coconut green curry of your life and feel the sweat beading on your forehead as the humidity creeps into the depth of your soul. As overwhelming as it may be the first couple of days, trust me, once you’re there and experience the bustling streets of Bangkok and then head to the beaches and islands, you’ll be glad you booked that ticket.</p>
+    <br>
+    <ul>
+        <li>Thailand offers tourism for every budget</li>
+        <li>Thailand welcomes and caters to tourists in a big way.</li>
+        <li>In tourist areas, many speak English and other foreign languages, with signs, menus, et al often including multiple languages</li>
+        <li>Nice beaches and cultural sites are everywhere.</li>
+        <li>Local transportation is cheap and easy.</li>
+    </ul>
+    <ol>
+        <li>Thiland</li>
+        <li>Japan</li>
+        <li>India</li>
+    </ol>
+    <br>
+    <img src="thiland.jpg">
+    <img src="Thailand-Travel-Guide.jpg">
+    <br>
+<a href="https://www.google.com/search?q=travel+destinations+in+thailand&oq=travel+destinations+in+thailand&g">Thiland travel destination link</a>
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+</body>
+</html>

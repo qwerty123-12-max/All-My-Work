@@ -1,0 +1,45 @@
+body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* navbar container*/
+nav{
+    background: black;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-content: center;
+}
+
+/*links inside the menu*/
+nav a{
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+}
+
+nav a:hover{
+    background: black;
+}
+
+/* button style*/
+button{
+    background: black;
+    color: white;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+/* collapsible menu*/
+#menu{
+    display: none;
+}
+
+/*show menu when "show" class is added*/
+#menu.show{
+    display: block;
+}
