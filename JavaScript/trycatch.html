@@ -1,0 +1,24 @@
+<script>
+    // Basic try-catch example
+try {
+    // Code that might throw an error
+    let x = y + 1; // 'y' is not defined, will throw a ReferenceError
+}
+catch (error) {
+    // This blocks runs if an error occurs in the try block
+    console.log("Error caught: ", error.message);
+}
+
+// Try catch with finally
+try {
+    let x = y + 1;
+}
+catch (error) {
+    console.log("Error caught: ", error.message);
+}
+finally {
+    // This block runs regardless of whether an error occurred or not
+    console.log("print a message regardless.");
+}
+
+</script>

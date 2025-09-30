@@ -1,0 +1,15 @@
+<script>
+    // Example 1: Parsing a JSON string
+const jsonString = '{"name": "Alice", "age": 25}';
+const obj = JSON.parse(jsonString); // Converts JSON string to JavaScript object
+console.log(obj.name); // Output Alice
+
+// Example 2: Converting a string to a TSON string
+const person ={ name: "Bob", age: 30};
+const jsonPerson = JSON.stringify(person); // Converts javaScript object to JSON string
+console.log(jsonPerson); // Output: { "name": "Bob", "age": 30 }
+
+// Example 3: Parsing an array from a JSON
+const jsonArray = '[1, 2, 3, 4]';
+const arr = JSON.parse(jsonArray); // Converts JSON string to JavaScript array
+console.log(arr[2]); // Output: 3
